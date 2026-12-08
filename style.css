@@ -6,12 +6,19 @@
   --charcoal: #22231E;
   --dark-green: #3F5E2A;
   --light-green: #879F53;
-  --white: #FFFFFF;
+  --white: #f8f6f6;
 }
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 15px;
+  background-color: var(--bg-cream);
+  color: var(--charcoal);
+  line-height: 1.6;
 }
 h1,h2,h3{
     font-family: "Fraunces", serif; 
@@ -19,6 +26,7 @@ h1,h2,h3{
 h1{
     font-weight: 600;
     font-size: 28px;
+    margin-bottom: 16px;
 }
 h2{
     font-weight: 500;
@@ -37,3 +45,64 @@ header {
   border-bottom: 1px solid var(--light-green);
   font-weight: 500;
 }
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  align-items: center;
+}
+#figma-btn {
+  background-color: var(--peach-accent);
+  color: var(--charcoal);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+}
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 50px;
+  background-color: var(--white);
+  border: 1px solid var(--light-green);
+  border-radius: 16px;
+}
+.hero p {
+  margin-bottom: 12px;
+  max-width: 550px;
+}
+.hero img {
+  width: 300px;
+  height: 360px;
+  object-fit: cover;
+  border: 1px solid var(--light-green);
+  border-radius: 12px;
+}
+.page-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+  max-width: 1100px;
+  margin: 0 auto 80px;
+}
+aside {
+  width: 240px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 30px;
+  background-color: var(--white);
+  border: 1px solid var(--light-green);
+  border-radius: 12px;
+  padding: 24px;
+}
+aside ul {
+  list-style: none;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+} 
