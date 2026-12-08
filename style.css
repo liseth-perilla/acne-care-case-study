@@ -13,3 +13,27 @@
   margin: 0;
   padding: 0;
 }
+h1,h2,h3{
+    font-family: "Fraunces", serif; 
+}
+h1{
+    font-weight: 600;
+    font-size: 28px;
+}
+h2{
+    font-weight: 500;
+    font-size: 20px;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: var(--dark-green);
+  border-bottom: 1px solid var(--light-green);
+  font-weight: 500;
+}
