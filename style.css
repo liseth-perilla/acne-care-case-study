@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root{
+  --bg-cream: #FAF6F3;
+  --peach-accent: #E5A093;
+  --charcoal: #22231E;
+  --dark-green: #3F5E2A;
+  --light-green: #879F53;
+  --white: #FFFFFF;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
