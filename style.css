@@ -42,6 +42,9 @@ a {
   display: block;
 }
 header {
+  position: sticky;
+  top: 0px;
+  z-index: 100;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -64,6 +67,15 @@ nav ul {
   border: none;
   border-radius: 8px;
   font: inherit;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+#figma-btn:hover,
+#figma-btn:focus {
+  background-color: #d4968c; 
+  transform: translateY(-2px);
+  outline: 1.5px solid #ffffff;
+  outline-offset: 2px;
 }
 .hero {
   display: flex;
@@ -97,7 +109,7 @@ aside {
   width: 240px;
   flex-shrink: 0;
   position: sticky;
-  top: 30px;
+  top: 115px;
   background-color: var(--white);
   border: 1px solid var(--light-green);
   border-radius: 12px;
